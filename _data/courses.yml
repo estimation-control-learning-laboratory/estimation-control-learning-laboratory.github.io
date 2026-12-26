@@ -1,0 +1,29 @@
+# Courses on the home page. "link" is optional; without it the name is plain text.
+- number: ENME 303
+  name: Computational Methods for Engineers
+  semesters: Fall 2023, Fall 2024, Fall 2025, Fall 2026
+  #link: https://github.com/estimation-control-learning-laboratory/
+
+- number: ENME 403
+  name: Automatic Control
+  semesters: Fall 2021, Spring 2023, Spring 2024, Spring 2025, Spring 2026
+  link: https://github.com/estimation-control-learning-laboratory/umbc-automatic-control
+
+- number: ENME 408
+  name: 'Special Topics: UAV Dynamics and Control'
+  semesters: Spring 2026
+  link: https://github.com/estimation-control-learning-laboratory/umbc-uav-dynamics-control
+
+- number: ENME 605
+  name: Advanced Control Systems
+  semesters: Spring 2022, Fall 2023, Fall 2024, Fall 2025, Fall 2026
+  #link: https://github.com/estimation-control-learning-laboratory/
+
+- number: ENME 664
+  name: Dynamics
+  semesters: Fall 2022
+
+- number: ENME 221
+  name: Dynamics
+  semesters: Spring 2025
+  with: Dr. Juan Paredes

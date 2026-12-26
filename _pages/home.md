@@ -5,6 +5,37 @@ sitemap: false
 permalink: /
 ---
 
+<style>
+/* Lines up the opening text with the top of the photo frame when they sit side by side */
+@media (min-width: 576px) {
+  .home-intro { padding-top: 14px; }
+}
+</style>
+
+<p class="lead home-intro" style="font-size: 1.35rem; line-height: 1.5;">
+At the Control, Estimation, and Learning Laboratory (CELL), we study how to control systems that are hard to model, and how to keep them safe.
+</p>
+
+<div class="row mt-4" style="font-size: 1.15rem;">
+<div class="col-lg-6 mb-3">
+<h4>Data-driven adaptive control</h4>
+<p>We develop data-driven techniques that can control complex systems without a model, using only streaming data. This work is motivated by hypersonic propulsion and by vibration suppression in flexible structures.</p>
+</div>
+<div class="col-lg-6 mb-3">
+<h4>Safety and recovery control</h4>
+<p>We develop theory for keeping a system within its safe limits. When a system starts outside those limits, our recovery techniques bring it back in finite time and keep it there, even when some of its parameters are unknown. This work is motivated by autonomous systems and robotics.</p>
+</div>
+<div class="col-lg-6 mb-3">
+<h4>Legged locomotion</h4>
+<p>We are beginning to study how legged robots can walk safely when the ground and the load they carry change. Our approach starts from control theory, with the goal of bringing safety guarantees to robots that learn as they move. This work is motivated by robots that must operate on uneven and unfamiliar terrain.</p>
+</div>
+<div class="col-lg-6 mb-3">
+<h4>Collaborative control</h4>
+<p>We study how several aerial vehicles can carry a shared load together, when the motion of each one affects all the others. Our techniques coordinate the forces between the vehicles and the load, and we examine what is lost when each vehicle ignores the others. This work is motivated by aerial transport and multi-agent robotics.</p>
+</div>
+</div>
+
+{% comment %} Previous introduction, not shown
 ## Welcome!
 
 At **Control, Estimation, and Learning Laboratory (CELL)**, we design intelligent and adaptive controllers and estimators that thrive in unpredictable, real-world environments. We blend control theory, optimization, and machine learning to make robots, drones, and autonomous systems smarter, faster, and more robust.
@@ -28,9 +59,7 @@ Autonomous systems are everywhere. We push the frontier of intelligent systems b
 - reducing reliance on human intervention and human expertise,
 - enabling smarter decision-making in high-stakes, real­-time scenarios, and 
 - bridging theory and application — hybridizing classical control design with cutting-edge learning for truly resilient performance.
-
-
-
+{% endcomment %}
 
 <!-- 2025_11_16 - Run the following commands to build and serve the site locally:
 bundle exec jekyll build

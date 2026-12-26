@@ -1,0 +1,10 @@
+<div class="jumbotron">
+  <h4>Teaching</h4>
+
+  <ul>
+  {% for course in site.data.courses %}
+    <li>{{ course.number }}: {% if course.link %}<a href="{{ course.link }}">{{ course.name }}</a>{% else %}{{ course.name }}{% endif %}, {{ course.semesters }}{% if course.with %} (with {{ course.with }}){% endif %}</li>
+  {% endfor %}
+  </ul>
+
+</div>
