@@ -1,5 +1,6 @@
 ---
 title: "Talks"
+published: false # not in use, the talks are on the home page
 layout: gridlay
 sitemap: false
 permalink: /talks/
@@ -23,11 +24,17 @@ permalink: /talks/
 </style>
 
 <div class="jumbotron">
-### Invited talks
-{% bibliography --query @incollection[keywords ^= invited] %}
+<h3>Invited Talks</h3>
+<ul>
+{% for talk in site.data.talks %}
+<li>{{ talk.location }}, {{ talk.year }}: <i>{{ talk.title }}</i></li>
+{% endfor %}
+</ul>
 </div>
 
+{% comment %} Regular talks are not shown
 <div class="jumbotron">
 ### Regular talks
 {% bibliography --query @incollection[keywords != invited] %}
 </div>
+{% endcomment %}

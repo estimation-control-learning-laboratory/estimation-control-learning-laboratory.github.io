@@ -1,0 +1,10 @@
+<div class="jumbotron">
+  <h4>Invited Talks</h4>
+
+  <ul>
+  {% for talk in site.data.talks %}
+    <li>{{ talk.location }}, {{ talk.year }}: <i>{{ talk.title }}</i></li>
+  {% endfor %}
+  </ul>
+
+</div>

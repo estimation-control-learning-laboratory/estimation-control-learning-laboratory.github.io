@@ -1,0 +1,29 @@
+# Invited talks on the home page, newest first
+- location: University of Virginia
+  year: 2026
+  title: 'Safely Controlling Large-Scale Systems with the Wrong Model: Dynamic Mode Adaptive Control for Complex Dynamical Systems'
+
+- location: Purdue University
+  year: 2026
+  title: 'Can We Control Flow Without Models? The Role of Modeling in Learning-Based Control of Air-Breathing Engines'
+
+- location: NAVAIR, Patuxent River
+  year: 2025
+  title: 'Safe and Adaptive Control of Multirotors'
+
+- location: Brigham Young University
+  year: 2025
+  title: 'Preserving Stability Guarantees in Safe Control'
+
+- location: Penn State University
+  year: 2024
+  title: 'Bridging Model-based and Learning-based Control for "Difficult" Systems'
+
+- location: NAVAIR, Patuxent River
+  year: 2023
+  title: 'Data-driven, Learning-based, Adaptive Control of Autonomous Air Vehicles'
+
+# Not shown
+#- location: Workshop on Machine Learning, Data Mining and Data Assimilation in Geospace
+#  year: 2020
+#  title: 'Data-Driven Parameter Estimation for Large-Scale Physics-Based Models without Ensembles or Gradients'

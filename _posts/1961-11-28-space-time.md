@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Space-Time"
+published: false # template example, not in use
 date: 1961-11-28
 categories: "Lecture Notes"
 ---

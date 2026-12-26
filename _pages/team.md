@@ -1,16 +1,17 @@
 ---
-title: "Team"
+title: "People"
 layout: gridlay
 sitemap: false
 permalink: /team/
 ---
 
-## Team
+## People
 
 <!---
 **We are looking for new team members** [(see openings)]({{ site.url }}{{ site.baseurl }}/vacancies) **!**
 --->
 
+{% comment %} PI section not shown, the home page has the same details
 ## PI
 
 {% for member in site.data.pi %}
@@ -36,6 +37,8 @@ permalink: /team/
 </div>
 
 {% endfor %}
+
+{% endcomment %}
 
 ## Current Members
 
@@ -102,7 +105,7 @@ permalink: /team/
 </div>
 <div class="col-sm-4 col-xs-12">
   <h4>{{ member.name }}</h4>
-  <i>{{ member.duration }} <br> Currently at: {{ member.info }}</i>
+  <i>{{ member.duration }} {% if member.info %}<br> Currently at: {{ member.info }}{% endif %}</i>
   <ul style="overflow: hidden">
   </ul>
 </div>

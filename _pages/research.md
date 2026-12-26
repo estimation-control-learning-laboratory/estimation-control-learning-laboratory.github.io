@@ -55,7 +55,7 @@ The project aims to develop a learning-based adaptive control system for regulat
 - Co-Principal Investigator – Dr. Alireza Farahmandi, NAWCWD, China Lake, CA
 - **Student Members**
   - Parham Oveissi, PhD Candidate, University of Maryland, Baltimore County
-  - Alex Dorsey, Undergraduate Research Assistant, University of Maryland, Baltimore County
+  - Alex Dorsey, Graduate Student, University of Maryland, Baltimore County
   - Alex Boueri, PhD Candidate, Purdue University
 - **Past Team Members**
   - Joshua McBeth, PhD Candidate, University of Arizona
@@ -70,15 +70,16 @@ The project aims to develop a learning-based adaptive control system for regulat
 - Oveissi, P., Dorsey, A., Khokhar, G. T., Hanquist, K. M., and Goel, A., “Adaptive Combustion Regulation in High-Fidelity Computational Model of Solid Fuel Ramjet,” AIAA SciTech 2025 Forum, AIAA Paper 2025-0352, January 2025. DOI: [https://doi.org/10.2514/6.2025-0352](https://doi.org/10.2514/6.2025-0352)
 - Khokhar, G. T., McBeth, J., Hanquist, K. M., Oveissi, P., and Goel, A., “Investigation of Solid Fuel Ramjets Using Analytical Theory and Computational Fluid Dynamics,” AIAA SciTech 2025 Forum, AIAA Paper 2025-0392, January 2025. DOI: [https://doi.org/10.2514/6.2025-0392](https://doi.org/10.2514/6.2025-0392)
 - Oveissi, P., Dorsey, A., McBeth, J., Hanquist, K. M., and Goel, A., “Learning-Based Thrust Regulation of Solid-Fuel Ramjet in Flight Conditions,” AIAA SciTech 2025 Forum, AIAA Paper 2025-2805, January 2025. DOI: [https://doi.org/10.2514/6.2025-2805](https://doi.org/10.2514/6.2025-2805)
-- DeBoskey, R., Oveissi, P., Narayanaswamy, V., and Goel, A., “An In-Situ Solid Fuel Ramjet Thrust Monitoring and Regulation Framework Using Neural Networks and Adaptive Control,” 2025 IEEE Conference on Control Technology and Applications (CCTA), IEEE, August 2025, pp. 377–382. DOI: [10.1109/CCTA53793.2025.11151497](10.1109/CCTA53793.2025.11151497)
-- Dorsey, A., Oveissi, P., Barton, J. D., and Goel, A., “Swarm-optimized Adaptive Augmentation of Missile Autopilot,” AIAA 2026-2164. AIAA SCITECH 2026 Forum. DOI:[https://doi.org/10.2514/6.2026-2164]
-- Dorsey, A., and Goel, A., "Feedback Linearization-based Guidance Law for Guaranteed Interception," AIAA 2026-1587. AIAA SCITECH 2026 Forum. January 2026. DOI:[https://doi.org/10.2514/6.2026-1587]
-- Oveissi, P., Khokhar, G. T., Hanquist, K. M., and Goel, A., “Thrust Regulation in a Solid Fuel Ramjet using Dynamic Mode Adaptive Control,” AIAA 2026-1389. AIAA SCITECH 2026 Forum. January 2026. DOI:[https://doi.org/10.2514/6.2026-1389]
-- McBeth, J., Hanquist, K. M., Oveissi, P., and Goel, A., “RANS-Fidelity Modeling and Control of Solid Fuel Ramjets,” AIAA 2026-1583. AIAA SCITECH 2026 Forum. January 2026. DOI:[https://doi.org/10.2514/6.2026-1583]
-- DeBoskey, R., Oveissi, P., Narayanaswamy, V., and Goel, A., “Evaluation of In-situ Adaptive Thrust Monitoring and Regulation Framework for Solid-Fuel Ramjets,” AIAA Journal 2026 64:6, 3624-3632.
-- Oveissi, P., DeBoskey, R., Narayanaswamy, V., and Goel, A., "Adaptive Thrust Regulation in Solid Fuel Ramjet With Variable Goemetry Inlet," AIAA 2026-1388. AIAA SCITECH 2026 Forum. January 2026. DOI:[https://doi.org/10.2514/6.2026-1388]
+- DeBoskey, R., Oveissi, P., Narayanaswamy, V., and Goel, A., “An In-Situ Solid Fuel Ramjet Thrust Monitoring and Regulation Framework Using Neural Networks and Adaptive Control,” 2025 IEEE Conference on Control Technology and Applications (CCTA), IEEE, August 2025, pp. 377–382. DOI: [https://doi.org/10.1109/CCTA53793.2025.11151497](https://doi.org/10.1109/CCTA53793.2025.11151497)
+- Dorsey, A., Oveissi, P., Barton, J. D., and Goel, A., “Swarm-optimized Adaptive Augmentation of Missile Autopilot,” AIAA 2026-2164. AIAA SCITECH 2026 Forum. DOI: [https://doi.org/10.2514/6.2026-2164](https://doi.org/10.2514/6.2026-2164)
+- Dorsey, A., and Goel, A., "Feedback Linearization-based Guidance Law for Guaranteed Interception," AIAA 2026-1587. AIAA SCITECH 2026 Forum. January 2026. DOI: [https://doi.org/10.2514/6.2026-1587](https://doi.org/10.2514/6.2026-1587)
+- Oveissi, P., Khokhar, G. T., Hanquist, K. M., and Goel, A., “Thrust Regulation in a Solid Fuel Ramjet using Dynamic Mode Adaptive Control,” AIAA 2026-1389. AIAA SCITECH 2026 Forum. January 2026. DOI: [https://doi.org/10.2514/6.2026-1389](https://doi.org/10.2514/6.2026-1389)
+- Boueri, A., Hanquist, K. M., Oveissi, P., and Goel, A., “RANS-Fidelity Modeling and Control of Solid Fuel Ramjets,” AIAA 2026-1583. AIAA SCITECH 2026 Forum. January 2026. DOI: [https://doi.org/10.2514/6.2026-1583](https://doi.org/10.2514/6.2026-1583)
+- DeBoskey, R., Oveissi, P., Narayanaswamy, V., and Goel, A., “Evaluating an In-Situ Adaptive Thrust Control Framework for Solid-Fuel Ramjets,” AIAA Journal 2026 64:6, 3624-3632. DOI: [https://doi.org/10.2514/1.J066246](https://doi.org/10.2514/1.J066246)
+- Oveissi, P., DeBoskey, R., Narayanaswamy, V., and Goel, A., "Adaptive Thrust Regulation in Solid Fuel Ramjet With Variable Geometry Inlet," AIAA 2026-1388. AIAA SCITECH 2026 Forum. January 2026. DOI: [https://doi.org/10.2514/6.2026-1388](https://doi.org/10.2514/6.2026-1388)
 - [In preparation] Dorsey, A., and Goel, A., “A Generalized Guidance Law for Missile Interception,” Journal of Guidance, Navigation, & Control.
-- [Under review] Khokhar, G. T., Hanquist, K. M., Oveissi, P., and Goel, A., “Computational Modeling and Learning-Based Adaptive Control of Solid-Fuel Ramjets,” AIAA JSR.
+- Khokhar, G. T., Hanquist, K. M., Oveissi, P., Dorsey, A., and Goel, A., “Adaptive Thrust Regulation in a Computational Supersonic Propulsion Model,” Journal of Spacecraft and Rockets, December 2026. DOI: [https://doi.org/10.2514/1.A36763](https://doi.org/10.2514/1.A36763)
+- Oveissi, P., Boueri, A., Hanquist, K. M., and Goel, A., “Dynamic Mode Adaptive Control of a Bypass-Actuated Solid Fuel Ramjet,” accepted to AIAA SciTech Forum, January 2027.
 
 </div>
 </div>
@@ -102,17 +103,19 @@ We also explore convex discrete-time CBF formulations and sigmoid-integral Lyapu
 #### Team
 - Principal Investigator – Dr. Ankit Goel, Assistant Professor, University of Maryland, Baltimore County
 - Co-Principal Investigator – Dr. James Usevitch, Assistant Professor, BYU
-- Co-Principal Investigator – Dr. Juan Paredes, Postdoctoral Research Fellow, University of Maryland, Baltimore County
+- Co-Principal Investigator – Dr. Juan Paredes, Postdoctoral Research Fellow, University of Michigan, Ann Arbor
 - **Student Members**
-  - Jhon Portella, PhD Candidate, University of Maryland, Baltimore County
-  - Alex Dorsey, Undergraduate Research Assistant, University of Maryland, Baltimore County
+  - Alex Dorsey, Graduate Student, University of Maryland, Baltimore County
+- **Past Team Members**
+  - Dr. Jhon Portella, Postdoctoral Research Fellow, University of Michigan, Ann Arbor
 
 
 #### Publications
 - Usevitch, J., Salazar, J.A.P. and Goel, A., 2025. Computing Safe Control Inputs using Discrete-Time Matrix Control Barrier Functions via Convex Optimization. arXiv preprint arXiv:2510.09925.
-- Delgado, J.M.P. and Goel, A., 2025. Stability Preserving Safe Control of a Bicopter. arXiv preprint arXiv:2510.07145.
-- Salazar, J.A.P., Usevitch, J. and Goel, A., 2025. Predictive Control Barrier Functions for Discrete-Time Linear Systems with Unmodeled Delays. arXiv preprint arXiv:2510.01059.
-- Delgado, J.M.P. and Goel, A., 2025. A Constraint-Lifting Framework for Safe and Stable Nonlinear Control. Submitted to IEEE ITAC.
+- Delgado, J.M.P. and Goel, A., 2026. Stability Preserving Safe Control of a Bicopter. 2026 American Control Conference (ACC), pp. 438–443. arXiv:2510.07145.
+- Salazar, J.A.P., Usevitch, J. and Goel, A., 2026. Predictive Control Barrier Functions for Discrete-Time Linear Systems with Unmodeled Delays. 2026 American Control Conference (ACC), pp. 3876–3881. arXiv:2510.01059.
+- Delgado, J.M.P. and Goel, A., 2026. A Constraint-Lifting Framework for Safe and Stable Nonlinear Control. arXiv preprint arXiv:2604.25007.
+- Delgado, J.M.P. and Goel, A., 2026. Adaptive Constraint-Lifting Control with Stability and Invariance Guarantees. 2026 IEEE Conference on Decision and Control (CDC), to appear. arXiv:2604.24984.
 </div>
 </div>
 
@@ -137,14 +140,18 @@ Our recent work investigates two complementary control paradigms for vibration s
 
 #### Team
 - Principal Investigator – Dr. Ankit Goel, Assistant Professor, University of Maryland, Baltimore County
-- Co-Principal Investigator – Dr. Juan Paredes, Postdoctoral Research Fellow, University of Maryland, Baltimore County
+- Co-Principal Investigator – Dr. Juan Paredes, Postdoctoral Research Fellow, University of Michigan, Ann Arbor
 - **Student Members**
+  - Maximilian Moody, Undergraduate Research Assistant, University of Maryland, Baltimore County
+- **Past Team Members**
   - Olvin Moran, Undergraduate Research Assistant, University of Maryland, Baltimore County
-  - Maximillian Moody, Undergraduate Research Assistant, University of Maryland, Baltimore County
 
 
 #### Publications
 - Paredes Salazar, J.A. and Goel, A., "Model-Free Adaptive Output Feedback Vibration Suppression in a Cantilever Beam," AIAA 2026-1845. AIAA SCITECH 2026 Forum. January 2026. DOI: [https://doi.org/10.2514/6.2026-1845](https://doi.org/10.2514/6.2026-1845)
 - Mirtaba, M., Paredes Salazar, J.A., Huang, D. and Goel, A., 2026. Low-Order H2/H-infinity Controller Design for Aeroelastic Vibration Suppression. AIAA 2026-1846. AIAA SCITECH 2026 Forum. January 2026. DOI: [https://doi.org/10.2514/6.2026-1846](https://doi.org/10.2514/6.2026-1846)
+- Moody, M., Moran, O., Paredes Salazar, J.A., and Goel, A., "Modeling and Data-Driven Flutter Suppression in a Pitch-Plunge Aeroelastic System," accepted to AIAA SciTech Forum, January 2027. arXiv: [2611.39844](https://arxiv.org/abs/2611.39844)
+- Moran, O., Paredes Salazar, J.A., and Goel, A., "Adaptive Vibration Suppression in Soft-Supported Beam Models of Helicopter Airframes," accepted to AIAA SciTech Forum, January 2027.
+- Paredes Salazar, J.A., Moran, O., and Goel, A., "Model-Free Vibration Suppression in a Cantilever Beam using Dynamic Mode Adaptive Control," accepted to AIAA SciTech Forum, January 2027.
 </div>
 </div>

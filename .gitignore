@@ -6,3 +6,5 @@ _site/
 Gemfile.lock
 package-lock.json
 node_modules/
+# Talk slides, kept only on this computer
+files/talks/

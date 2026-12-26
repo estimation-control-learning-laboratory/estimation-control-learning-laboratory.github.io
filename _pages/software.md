@@ -1,5 +1,6 @@
 ---
 title: "Software"
+published: false # template example, not in use
 layout: gridlay
 sitemap: false
 permalink: /software/

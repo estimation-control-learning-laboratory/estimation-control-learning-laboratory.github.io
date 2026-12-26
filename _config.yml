@@ -13,7 +13,8 @@ baseurl: ""
 # Footer info
 affiliation: >
   Ankit Goel<br/>
-  Professor of Mechanical Engineering<br/>
+  Assistant Professor, Mechanical Engineering<br/>
+  Affiliate Assistant Professor, Computer Science and Electrical Engineering<br/>
   University of Maryland Baltimore County
 
 location: >
@@ -27,8 +28,12 @@ contact: >
 # Pages shown in navbar
 nav_pages:
   - name: team
-  - name: publications
-  - name: talks
+    label: "People"
+  # Not in the menu: the home page links to Google Scholar, and _pages/publications.md is switched off
+  # - name: publications
+  #   url: "https://scholar.google.com/citations?user=-y_ANX0AAAAJ"
+  # Not in the menu: the talks are on the home page, and _pages/talks.md is switched off
+  # - name: talks
   - name: research
   - name: join-us
     label: "Join CELL"
@@ -93,3 +98,9 @@ exclude:
   - switch_theme.sh
   - tags
   - Rakefile
+  # Talk slides, not public
+  - files/talks
+  # Template example files, not in use
+  - papers/example_proceeding.pdf
+  - papers/feynman06.pdf
+  - papers/feynman39.pdf

@@ -17,7 +17,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <a class="nav-item nav-link" href="{{ site.url }}{{ site.baseurl }}/">Home</a>
             {% for page in site.nav_pages %}
                 {% if page.name != "software" %}
-                    <a class="nav-item nav-link" href="{{ site.url }}{{ site.baseurl }}/{{page.name}}">
+                    <a class="nav-item nav-link" {% if page.url %}href="{{ page.url }}" target="_blank" rel="noopener"{% else %}href="{{ site.url }}{{ site.baseurl }}/{{page.name}}"{% endif %}>
                         {% if page.label %}{{ page.label }}{% else %}{{ page.name | capitalize }}{% endif %}
                     </a>
                 {% endif %}

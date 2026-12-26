@@ -1,14 +1,16 @@
-- name: Juan Augusto Paredes Salazar
-  photo: paredes.jpg
-  info: Postdoc, started Aug 2024
-  email: japarede@umbc.edu
-  website: https://japaredes.github.io/
+# Moved to alumni.yml, December 2026
+#- name: Juan Augusto Paredes Salazar
+#  photo: paredes.jpg
+#  info: Postdoc, started Aug 2024
+#  email: japarede@umbc.edu
+#  website: https://japaredes.github.io/
 
-- name: Jhon Manuel Delgado Portella
-  photo: Jhon.png
-  info: PhD Candidate, started Spring 2022
-  email: jportel1@umbc.edu
-  #website: https://japaredes.github.io/
+# Moved to alumni.yml, December 2026
+#- name: Jhon Manuel Delgado Portella
+#  photo: Jhon.png
+#  info: PhD Candidate, started Spring 2022
+#  email: jportel1@umbc.edu
+#  #website: https://japaredes.github.io/
 
 - name: Parham Oveissi
   photo: Parham.jpg
@@ -16,15 +18,16 @@
   email: parhamo1@umbc.edu
   #website: https://japaredes.github.io/
 
-- name: Mohammad Mirtaba 
-  photo: mirtaba.jpg
-  info: PhD Candidate, started Fall 2023
-  email: mmirtab1@umbc.edu
-  #website: https://japaredes.github.io/
+# Moved to alumni.yml, December 2026
+#- name: Mohammad Mirtaba 
+#  photo: mirtaba.jpg
+#  info: PhD Candidate, started Fall 2023
+#  email: mmirtab1@umbc.edu
+#  #website: https://japaredes.github.io/
 
 - name: Alex Dorsey 
   photo: Alex.jpg
-  info: Undergraduate Researcher, started Spring 2024
+  info: Graduate Student, started Spring 2024 as an undergraduate researcher
   email: adorsey4@umbc.edu
   #website: https://japaredes.github.io/
 
@@ -34,11 +37,12 @@
   email: mmoody3@umbc.edu
   #website: https://japaredes.github.io/
 
-- name: Olvin Moran
-  photo: Olvin.jpeg
-  info: Undergraduate Researcher, started Summer 2025
-  email: omoran1@umbc.edu
-  #website: https://japaredes.github.io/
+# Moved to alumni.yml, December 2026
+#- name: Olvin Moran
+#  photo: Olvin.jpeg
+#  info: Undergraduate Researcher, started Summer 2025
+#  email: omoran1@umbc.edu
+#  #website: https://japaredes.github.io/
 
 - name: Aidan Fleischer
   photo: aidan.jpeg
@@ -46,11 +50,44 @@
   email: afleisc1@umbc.edu
   #website: https://japaredes.github.io/
 
-- name: Ian Wright
-  photo: Ian-Wright.JPEG
-  info: Undergraduate Researcher, started Fall 2025
-  email: iwright1@umbc.edu
-  #website: https://japaredes.github.io/
+# Moved to alumni.yml, December 2026
+#- name: Ian Wright
+#  photo: Ian-Wright.JPEG
+#  info: Undergraduate Researcher, started Fall 2025
+#  email: iwright1@umbc.edu
+#  #website: https://japaredes.github.io/
+
+- name: Anonno Singha Ray
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: PhD Student, started Fall 2026
+
+- name: Julia Chapman
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: Master's Student
+
+- name: Steven Sparks
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: Master's Student
+
+- name: Christian Henry Paje
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: Undergraduate Researcher
+
+- name: Damien Holland
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: Undergraduate Researcher
+
+- name: Nathan Balbuena
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: Undergraduate Researcher
+
+- name: Maximo Pasquier
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: Undergraduate Researcher
+
+- name: Paul Henderson
+  photo: CELL_Logo.png # placeholder until there is a photo
+  info: Undergraduate Researcher
 
 #- name: "This could be you !"
 #  photo: rock.jpg

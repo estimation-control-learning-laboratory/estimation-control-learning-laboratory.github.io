@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+published: false # not in use, the menu links to Google Scholar instead
 layout: gridlay
 sitemap: false
 permalink: /publications/

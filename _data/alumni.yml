@@ -3,6 +3,29 @@
 #  duration: In the lab 2015-18
 #  info: Now at Univeristy of X
 #  email: exampleemail@gmail.com
+- name: Juan Augusto Paredes Salazar
+  photo: paredes.jpg
+  duration: In the lab Aug 2024 - Apr 2026
+  info: University of Michigan, Ann Arbor, Postdoc
+
+- name: Jhon Manuel Delgado Portella
+  photo: Jhon.png
+  duration: In the lab Spring 2022 - Fall 2025, defended Ph.D. thesis December 2025
+  info: University of Michigan, Ann Arbor, Postdoc
+
+- name: Mohammad Mirtaba
+  photo: mirtaba.jpg
+  duration: Started Fall 2023, defended M.S. thesis December 2025
+  info: North Carolina State University, PhD Student
+
+- name: Olvin Moran
+  photo: Olvin.jpeg
+  duration: Undergraduate Researcher, started Summer 2025, graduated
+
+- name: Ian Wright
+  photo: Ian-Wright-small.jpg
+  duration: Undergraduate Researcher, started Fall 2025
+
 - name: Conor Fitzpatrick
   photo: conor.jpeg
   duration: In the lab Spring 2024 - Summer 2025
