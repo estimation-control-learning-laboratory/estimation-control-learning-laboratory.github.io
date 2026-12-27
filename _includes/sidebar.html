@@ -22,11 +22,11 @@
 {% endcomment %}
   </center>
 
-  <div style="width:fit-content; max-width:100%; margin:10px auto 15px auto">
-    {% if member.email %}<div style="margin-bottom:6px"><a href="mailto:{{ member.email }}" target="_blank" rel="noopener"><i class="fa fa-envelope-square fa-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> Email</a></div>{% endif %}
-    {% if member.scholar %}<div style="margin-bottom:6px"><a href="{{ member.scholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar-square ai-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> Google Scholar</a></div>{% endif %}
-    {% if member.github %}<div style="margin-bottom:6px"><a href="{{ member.github }}" target="_blank" rel="noopener"><i class="fa fa-github-square fa-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> Lab GitHub Repository</a></div>{% endif %}
-    {% if member.linkedin %}<div style="margin-bottom:6px"><a href="{{ member.linkedin }}" target="_blank" rel="noopener"><i class="fa fa-linkedin-square fa-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> LinkedIn</a></div>{% endif %}
+  <div style="display:grid; grid-template-columns:auto auto; gap:6px 12px; width:fit-content; max-width:100%; margin:10px auto 15px auto">
+    {% if member.email %}<div><a href="mailto:{{ member.email }}" target="_blank" rel="noopener"><i class="fa fa-envelope-square fa-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> Email</a></div>{% endif %}
+    {% if member.scholar %}<div><a href="{{ member.scholar }}" target="_blank" rel="noopener"><i class="ai ai-google-scholar-square ai-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> Google Scholar</a></div>{% endif %}
+    {% if member.github %}<div><a href="{{ member.github }}" target="_blank" rel="noopener"><i class="fa fa-github-square fa-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> Lab GitHub</a></div>{% endif %}
+    {% if member.linkedin %}<div><a href="{{ member.linkedin }}" target="_blank" rel="noopener"><i class="fa fa-linkedin-square fa-2x" style="width:1.3em; text-align:center; vertical-align:middle"></i> LinkedIn</a></div>{% endif %}
   </div>
 
   <ul style="overflow: hidden">

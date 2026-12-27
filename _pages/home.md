@@ -12,6 +12,9 @@ permalink: /
 }
 /* One card for each research area, holding its own heading, text and picture */
 .research-card { width: 100%; padding: 18px; background: #303030; border: 1px solid #444; border-radius: 6px; }
+/* The card under the bio, stretched to end level with the research cards */
+.design-build { font-size: 1.15rem; }
+@media (min-width: 1200px) { .design-build { flex: 1 0 auto; } }
 </style>
 
 <p class="lead home-intro" style="font-size: 1.35rem; line-height: 1.5;">
