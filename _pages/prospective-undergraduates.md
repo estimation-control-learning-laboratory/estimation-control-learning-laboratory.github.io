@@ -1,5 +1,8 @@
 ---
-layout: page
+# Now a section of the home page. Edit _includes/undergraduates.md; the text below is kept but not shown.
+# This address sends visitors to that section. To bring the page back, use "layout: page".
+layout: moved
+section: prospective-undergraduates
 title: "Prospective Undergraduates"
 permalink: /prospective-undergraduates/
 ---

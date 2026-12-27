@@ -1,6 +1,10 @@
 ---
 title: "Research"
-layout: gridlay
+# Now a section of the home page. Edit _includes/projects.md; the text below is kept but not shown.
+# This address sends visitors to that section. To bring the page back, use "layout: gridlay".
+layout: moved
+section: projects
+anchors: sfrj state-constrained-control active-vibration-suppression-in-flexible-structures
 sitemap: false
 permalink: /research/
 ---

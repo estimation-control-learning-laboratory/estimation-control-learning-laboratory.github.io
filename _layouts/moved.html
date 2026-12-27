@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+{% comment %}
+For pages whose content is now a section of the home page. The page file sets
+"section" (where to go) and, if needed, "anchors" (old links within the page that still work).
+{% endcomment %}
+<head>
+  <meta charset="utf-8">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/">
+  <script>
+    var anchors = "{{ page.anchors }}".split(" ");
+    var asked = location.hash.slice(1);
+    location.replace("{{ site.url }}{{ site.baseurl }}/#" + (asked && anchors.indexOf(asked) >= 0 ? asked : "{{ page.section }}"));
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url={{ site.url }}{{ site.baseurl }}/#{{ page.section }}"></noscript>
+</head>
+<body>
+  <a href="{{ site.url }}{{ site.baseurl }}/#{{ page.section }}">This page is now part of the home page.</a>
+</body>
+</html>

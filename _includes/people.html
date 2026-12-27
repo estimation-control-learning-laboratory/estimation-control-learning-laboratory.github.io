@@ -1,0 +1,34 @@
+<div class="jumbotron">
+  <h4>People</h4>
+
+  <h5>Current Members</h5>
+  <div class="people-grid">
+  {% for member in site.data.team_members %}
+    <div class="person">
+      <img src="{{ site.url }}{{ site.baseurl }}/images/{{ member.photo }}" alt="" loading="lazy"{% if member.photo contains "Logo" %} style="object-fit: contain; object-position: center; background: #000;"{% endif %}/>
+      <b>{{ member.name }}</b>
+      <i>{{ member.info }}</i>
+      <span>
+      {% if member.website %}<a href="{{ member.website }}" target="_blank" aria-label="Website"><i class="fa fa-home fa-lg"></i></a>{% endif %}
+      {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank" aria-label="Email"><i class="fa fa-envelope-square fa-lg"></i></a>{% endif %}
+      {% if member.scholar %}<a href="{{ member.scholar }}" target="_blank" aria-label="Google Scholar"><i class="ai ai-google-scholar-square ai-lg"></i></a>{% endif %}
+      {% if member.cv %}<a href="{{ member.cv }}" target="_blank" aria-label="CV"><i class="ai ai-cv-square ai-lg"></i></a>{% endif %}
+      {% if member.github %}<a href="{{ member.github }}" target="_blank" aria-label="GitHub"><i class="fa fa-github-square fa-lg"></i></a>{% endif %}
+      {% if member.researchgate %}<a href="{{ member.researchgate }}" target="_blank" aria-label="ResearchGate"><i class="ai ai-researchgate-square ai-lg"></i></a>{% endif %}
+      </span>
+    </div>
+  {% endfor %}
+  </div>
+
+  <h5>Alumni</h5>
+  <div class="people-grid">
+  {% for member in site.data.alumni %}
+    <div class="person">
+      <img src="{{ site.url }}{{ site.baseurl }}/images/{{ member.photo }}" alt="" loading="lazy"{% if member.photo contains "Logo" %} style="object-fit: contain; object-position: center; background: #000;"{% endif %}/>
+      <b>{{ member.name }}</b>
+      <i>{{ member.duration }}</i>
+      {% if member.info %}<i>Currently at: {{ member.info }}</i>{% endif %}
+    </div>
+  {% endfor %}
+  </div>
+</div>

@@ -27,19 +27,19 @@ contact: >
 
 # Pages shown in navbar
 nav_pages:
-  - name: team
-    label: "People"
+  # Not in the menu: these are now sections of the home page, linked from its left panel
+  # - name: team
+  #   label: "People"
   # Not in the menu: the home page links to Google Scholar, and _pages/publications.md is switched off
   # - name: publications
   #   url: "https://scholar.google.com/citations?user=-y_ANX0AAAAJ"
   # Not in the menu: the talks are on the home page, and _pages/talks.md is switched off
   # - name: talks
-  - name: research
-  - name: join-us
-    label: "Join CELL"
-  - name: prospective-undergraduates
-    label: "Prospective Undergraduates"
-  
+  # - name: research
+  # - name: join-us
+  #   label: "Join CELL"
+  # - name: prospective-undergraduates
+  #   label: "Prospective Undergraduates"
 
 include:
   - .htaccess

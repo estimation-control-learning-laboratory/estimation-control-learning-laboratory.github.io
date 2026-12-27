@@ -2,16 +2,29 @@
 layout: default
 ---
 
-  <div id="homeid" class="col-lg-7 col-sm-7 col-xs-12">
+  {% include home-nav.html %}
+
+  <div class="col-12 home-main">
+  <div class="row">
+
+  <div id="homeid" class="col-lg-8 col-sm-7 col-xs-12">
+	<div id="research" class="home-section"></div>
 	{{ content }}
   </div>
   
-  <div id="newsid" class="col-lg-5 col-sm-5 col-xs-12" >
+  <div id="newsid" class="col-lg-4 col-sm-5 col-xs-12" >
 	{% include sidebar.html %}
   </div>
 
   <div class="col-12">
-	{% include news.html %}
-	{% include talks.html %}
-	{% include teaching.html %}
+	<div id="news" class="home-section">{% include news.html %}</div>
+	<div id="invited-talks" class="home-section">{% include talks.html %}</div>
+	<div id="teaching" class="home-section">{% include teaching.html %}</div>
+	<div id="people" class="home-section">{% include people.html %}</div>
+	<div id="projects" class="home-section"><div class="jumbotron home-text">{% capture text %}{% include projects.md %}{% endcapture %}{{ text | markdownify }}</div></div>
+	<div id="join" class="home-section"><div class="jumbotron home-text">{% capture text %}{% include join.md %}{% endcapture %}{{ text | markdownify }}</div></div>
+	<div id="prospective-undergraduates" class="home-section"><div class="jumbotron home-text">{% capture text %}{% include undergraduates.md %}{% endcapture %}{{ text | markdownify }}</div></div>
+  </div>
+
+  </div>
   </div>

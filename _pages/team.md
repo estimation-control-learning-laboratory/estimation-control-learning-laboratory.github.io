@@ -1,6 +1,9 @@
 ---
 title: "People"
-layout: gridlay
+# Now a section of the home page. Edit _includes/people.html; the text below is kept but not shown.
+# This address sends visitors to that section. To bring the page back, use "layout: gridlay".
+layout: moved
+section: people
 sitemap: false
 permalink: /team/
 ---
